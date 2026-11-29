@@ -33,12 +33,14 @@ dreamForm.addEventListener('submit', async (e) => {
             body: JSON.stringify({dream_text: dream}),
         });
 
+        const data = await response.json();
 
         if (!response.ok) {
-            const data = await response.json().catch(() => ({}));
             showErrorMessage(data.error || 'Failed to process your dream. Please try again.');
             return;
         }
+
+        const newDream = data;
 
         // Clear form
         dreamText.value = '';
@@ -62,9 +64,7 @@ async function loadDreams() {
     try {
         const response = await fetch('/api/dreams');
         if (!response.ok) {
-            console.error('Error: Failed to fetch dreams');
-            dreamsContainer.innerHTML = '<p class="error">Failed to load dreams. Please refresh the page.</p>';
-            return;
+            throw new Error('Failed to fetch dreams');
         }
 
         const dreams = await response.json();
@@ -130,8 +130,7 @@ async function deleteDream(id) {
         });
 
         if (!response.ok) {
-            console.error('Error: Failed to delete dream');
-            return;
+            throw new Error('Failed to delete dream');
         }
 
         await loadDreams();
