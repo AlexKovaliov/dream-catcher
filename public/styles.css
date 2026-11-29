@@ -29,10 +29,10 @@
 
 @keyframes glow {
     0%, 100% {
-        text-shadow: 0 0 10px rgba(76, 81, 191, 0.5);
+        text-shadow: 0 0 10px rgba(102, 126, 234, 0.5);
     }
     50% {
-        text-shadow: 0 0 20px rgba(76, 81, 191, 0.8);
+        text-shadow: 0 0 20px rgba(102, 126, 234, 0.8);
     }
 }
 
@@ -92,7 +92,7 @@ header h1 {
 }
 
 h2 {
-    color: #3730a3;
+    color: #434190;
     margin-bottom: 20px;
     font-size: 1.6rem;
     font-weight: 600;
@@ -105,9 +105,8 @@ h2 {
 }
 
 #dreamForm label {
-    color: #2d3748;
-    font-size: 0.95rem;
-    font-weight: 500;
+    font-weight: 600;
+    color: #333;
 }
 
 textarea {
@@ -124,14 +123,14 @@ textarea {
 
 textarea:focus {
     outline: none;
-    border-color: #4c51bf;
+    border-color: #667eea;
     background: white;
-    box-shadow: 0 0 0 3px rgba(76, 81, 191, 0.1);
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
 }
 
 button {
     font-family: inherit;
-    background: linear-gradient(135deg, #4c51bf 0, #553c9a 100%);
+    background: linear-gradient(135deg, #4c51bf 0%, #553c9a 100%);
     color: white;
     border: none;
     padding: 15px 30px;
@@ -139,7 +138,7 @@ button {
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
-    transition: transform 0.3s ease, box-shadow 0.3s ease, opacity 0.3s ease;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
     box-shadow: 0 4px 15px rgba(76, 81, 191, 0.4);
     position: relative;
     overflow: hidden;
@@ -181,7 +180,7 @@ button:disabled {
     padding: 20px;
     margin-bottom: 20px;
     transition: transform 0.3s ease, box-shadow 0.3s ease;
-    background: linear-gradient(135deg, #f5f7fa 0, #c3cfe2 100%);
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
     box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
     position: relative;
 }
@@ -205,14 +204,14 @@ button:disabled {
 }
 
 .delete-btn {
-    background: linear-gradient(135deg, #9f1239 0, #991b1b 100%);
+    background: linear-gradient(135deg, #c53030 0%, #9b2c2c 100%);
     padding: 8px 16px;
     font-size: 0.875rem;
-    box-shadow: 0 2px 8px rgba(153, 27, 27, 0.3);
+    box-shadow: 0 2px 8px rgba(197, 48, 48, 0.3);
 }
 
 .delete-btn:hover {
-    box-shadow: 0 4px 12px rgba(153, 27, 27, 0.5);
+    box-shadow: 0 4px 12px rgba(197, 48, 48, 0.5);
     transform: translateY(-2px);
 }
 
@@ -224,14 +223,14 @@ button:disabled {
 }
 
 .interpretation {
-    background: linear-gradient(135deg, #4338ca15 0, #6b21a815 100%);
+    background: linear-gradient(135deg, #667eea15 0%, #764ba215 100%);
     padding: 15px;
     border-radius: 8px;
-    border-right: 1px solid rgba(67, 56, 202, 0.2);
+    border-right: 1px solid rgba(102, 126, 234, 0.2);
 }
 
 .interpretation h3 {
-    color: #4338ca;
+    color: #434190;
     font-size: 1rem;
     margin-bottom: 10px;
     font-weight: 600;
@@ -245,21 +244,21 @@ button:disabled {
 
 .read-more-btn {
     background: transparent;
-    color: #4338ca;
+    color: #434190;
     border: none;
     padding: 8px 15px;
     font-size: 0.95rem;
     font-weight: 600;
     cursor: pointer;
     margin-top: 10px;
-    transition: color 0.3s ease, text-decoration-thickness 0.3s ease;
+    transition: color 0.3s ease, text-decoration-thickness 0.3s ease, transform 0.3s ease;
     box-shadow: none;
     display: inline-block;
     text-decoration: underline;
 }
 
 .read-more-btn:hover {
-    color: #6b21a8;
+    color: #553c9a;
     transform: none;
     text-decoration-thickness: 2px;
 }
@@ -270,19 +269,19 @@ button:disabled {
 
 .loading, .empty {
     text-align: center;
-    color: #4a5568;
+    color: #718096;
     padding: 40px;
     font-size: 1.1rem;
     font-weight: 500;
 }
 
 .error {
-    background: linear-gradient(135deg, #9f1239 0, #991b1b 100%);
+    background: linear-gradient(135deg, #c53030 0%, #9b2c2c 100%);
     color: white;
     padding: 15px;
     border-radius: 10px;
     margin-bottom: 20px;
-    box-shadow: 0 4px 15px rgba(153, 27, 27, 0.3);
+    box-shadow: 0 4px 15px rgba(197, 48, 48, 0.3);
     font-weight: 500;
 }
 
@@ -291,12 +290,12 @@ button:disabled {
 }
 
 .error-alert {
-    background: linear-gradient(135deg, #9f1239 0, #991b1b 100%);
+    background: linear-gradient(135deg, #c53030 0%, #9b2c2c 100%);
     color: white;
     padding: 15px 20px;
     border-radius: 12px;
     margin-bottom: 20px;
-    box-shadow: 0 4px 15px rgba(153, 27, 27, 0.4);
+    box-shadow: 0 4px 15px rgba(197, 48, 48, 0.4);
     font-weight: 500;
     display: flex;
     justify-content: space-between;
@@ -328,45 +327,6 @@ button:disabled {
 
 .close-error:hover {
     opacity: 0.8;
-}
-
-@media (prefers-reduced-motion: reduce) {
-    body {
-        animation: none;
-    }
-
-    header h1 {
-        animation: none;
-    }
-
-    .add-dream,
-    .dreams-list {
-        animation: none;
-    }
-
-    .error-alert {
-        animation: none;
-    }
-
-    button::before {
-        transition: none;
-    }
-
-    textarea,
-    button,
-    .dream-card,
-    .read-more-btn,
-    .close-error {
-        transition: none;
-    }
-
-    button:hover,
-    button:active,
-    .dream-card:hover,
-    .delete-btn:hover,
-    .read-more-btn:active {
-        transform: none;
-    }
 }
 
 /* Mobile Responsive Styles */
@@ -549,5 +509,36 @@ footer {
 
     .loading, .empty {
         padding: 20px 10px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    header h1,
+    .add-dream,
+    .dreams-list,
+    .error-alert {
+        animation: none;
+    }
+
+    textarea,
+    button,
+    button::before,
+    .dream-card,
+    .read-more-btn,
+    .close-error {
+        transition: none;
+    }
+
+    button:hover,
+    button:active,
+    .dream-card:hover,
+    .delete-btn:hover,
+    .read-more-btn:active {
+        transform: none;
+    }
+
+    button:hover::before {
+        left: -100%;
     }
 }
