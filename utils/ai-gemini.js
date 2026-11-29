@@ -9,6 +9,7 @@ export async function getDreamInterpretation(dreamText) {
         throw new Error('Server misconfigured: GEMINI_API_KEY is missing');
     }
 
+    // Free tier (AI Studio): gemini-2.5-flash-lite is closed to new keys
     const model = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
 
     try {
